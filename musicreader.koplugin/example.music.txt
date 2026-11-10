@@ -1,0 +1,21 @@
+# Chapter Music mapping example
+#
+# Put this file next to the book and rename it to match the book stem:
+#   My Book.epub       -> My Book.music.txt
+#   My Book.music.txt
+#
+# You can map by KOReader ToC index:
+1 = tracks/intro_theme.mp3
+2 = tracks/calm_theme.mp3
+3 = tracks/calm_theme.mp3
+4 = tracks/battle_theme.mp3
+
+# Or by the exact chapter title shown in KOReader's table of contents.
+# Title matching ignores letter case and surrounding whitespace.
+#
+# The Lake of the Long Sun = tracks/lake.mp3
+# Nightside = tracks/night.mp3
+#
+# Relative paths are resolved from the folder containing this .music.txt file.
+# Absolute Android paths also work, for example:
+# 5 = /storage/emulated/0/Music/LongSun/chapter5.mp3
